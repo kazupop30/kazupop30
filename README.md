@@ -12,7 +12,7 @@ Software Engineering & AI Systems Builder focused on **Full-Stack Web Applicatio
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/kazupop30/groove-vault">GrooveVault v2</a></h3>
       <a href="https://github.com/kazupop30/groove-vault">
         <img src="assets/groove-vault-preview.png" alt="GrooveVault Preview" />
@@ -22,7 +22,7 @@ Software Engineering & AI Systems Builder focused on **Full-Stack Web Applicatio
       <p><code>Next.js 15</code> <code>React 19</code> <code>TypeScript</code> <code>Supabase</code> <code>Gemini Vision</code> <code>Tailwind v4</code></p>
       <p><a href="https://github.com/kazupop30/groove-vault">Explore Showcase &amp; Architecture &rarr;</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/kazupop30/sonny">S.O.N.N.Y. 7.0</a></h3>
       <a href="https://github.com/kazupop30/sonny">
         <img src="assets/sonny-preview.png" alt="S.O.N.N.Y. Preview" />
@@ -32,7 +32,9 @@ Software Engineering & AI Systems Builder focused on **Full-Stack Web Applicatio
       <p><code>Python</code> <code>WASAPI AEC</code> <code>Gemini</code> <code>CustomTkinter</code> <code>Win32/GDI+</code> <code>C# Launcher</code></p>
       <p><a href="https://github.com/kazupop30/sonny">Explore Showcase &amp; Architecture &rarr;</a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/kazupop30/token-xray">Token X-Ray</a></h3>
       <a href="https://github.com/kazupop30/token-xray">
         <img src="assets/token-xray-preview.png" alt="Token X-Ray Preview" />
@@ -42,6 +44,16 @@ Software Engineering & AI Systems Builder focused on **Full-Stack Web Applicatio
       <p><code>TypeScript</code> <code>C# .NET 10 WPF</code> <code>WebView2</code> <code>MCP App</code> <code>js-tiktoken</code> <code>Vitest</code></p>
       <p><a href="https://github.com/kazupop30/token-xray">Explore Showcase &amp; Architecture &rarr;</a></p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kazupop30/kreng-jai-ai">Kreng Jai AI</a></h3>
+      <a href="https://github.com/kazupop30/kreng-jai-ai">
+        <img src="assets/kreng-jai-ai-preview.png" alt="Kreng Jai AI Preview" />
+      </a>
+      <p><strong>Thai Legal Risk &amp; Social Comment Analyzer</strong></p>
+      <p>Full-stack Thai legal screening app evaluating pre-post captions and scanning comments across YouTube, Facebook, Instagram, and TikTok via 3-Gate LLM reasoning and async Apify Actors.</p>
+      <p><code>React 18</code> <code>Vite 5</code> <code>Tailwind CSS</code> <code>Flask</code> <code>Gemini AI</code> <code>Apify</code></p>
+      <p><a href="https://github.com/kazupop30/kreng-jai-ai">Explore Showcase &rarr;</a> · <a href="https://kreng-jai-ai.vercel.app">Live Demo &rarr;</a></p>
+    </td>
   </tr>
 </table>
 
@@ -49,9 +61,9 @@ Software Engineering & AI Systems Builder focused on **Full-Stack Web Applicatio
 
 ## Core Technical Skills
 
-- **Full-Stack & Web:** TypeScript, Next.js (App Router), React, Tailwind CSS, Zod, Progressive Web Apps (IndexedDB / Offline-First), PostgreSQL (`tsvector`, `pg_trgm`), Supabase, Netlify
+- **Full-Stack & Web:** TypeScript, Next.js (App Router), React 18/19, Vite, Tailwind CSS, Python Flask, Zod, Progressive Web Apps (IndexedDB / Offline-First), PostgreSQL (`tsvector`, `pg_trgm`), Supabase, Vercel, Netlify
 - **Desktop & Systems Engineering:** Python (`asyncio`, `ctypes` Win32/DWM/GDI+), C# / `.NET 10` (WPF, WebView2, WinForms Native Launchers), Windows WASAPI Audio & DSP (`scipy`, `numpy`), CustomTkinter
-- **AI & Multimodal Pipelines:** Google Gemini SDK (Vision Bounding Boxes, Tool Calling, Grounded Search), Faster-Whisper Local STT, Edge-TTS, `js-tiktoken`, Model Context Protocol (MCP Apps)
+- **AI & Multimodal Pipelines:** Google Gemini SDK (Vision Bounding Boxes, Tool Calling, Grounded Search), 3-Gate Structured Legal Reasoning, Apify Social Scraping Orchestration, Faster-Whisper Local STT, Edge-TTS, `js-tiktoken`, Model Context Protocol (MCP Apps)
 - **Engineering Discipline:** Clean Domain/Host Architecture Boundaries, Automated Unit Testing (Vitest), Secret/Safety Guardrails, Dual-Adapter & Dual-Storage Abstractions
 
 ---

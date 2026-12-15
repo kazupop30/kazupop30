@@ -12,7 +12,7 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/kazupop30/groove-vault">GrooveVault v2</a></h3>
       <a href="https://github.com/kazupop30/groove-vault">
         <img src="assets/groove-vault-preview.png" alt="GrooveVault Preview" />
@@ -22,7 +22,7 @@
       <p><code>Next.js 15</code> <code>React 19</code> <code>TypeScript</code> <code>Supabase</code> <code>Gemini Vision</code> <code>Tailwind v4</code></p>
       <p><a href="https://github.com/kazupop30/groove-vault">ดูรายละเอียดและสถาปัตยกรรม &rarr;</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/kazupop30/sonny">S.O.N.N.Y. 7.0</a></h3>
       <a href="https://github.com/kazupop30/sonny">
         <img src="assets/sonny-preview.png" alt="S.O.N.N.Y. Preview" />
@@ -32,7 +32,9 @@
       <p><code>Python</code> <code>WASAPI AEC</code> <code>Gemini</code> <code>CustomTkinter</code> <code>Win32/GDI+</code> <code>C# Launcher</code></p>
       <p><a href="https://github.com/kazupop30/sonny">ดูรายละเอียดและสถาปัตยกรรม &rarr;</a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/kazupop30/token-xray">Token X-Ray</a></h3>
       <a href="https://github.com/kazupop30/token-xray">
         <img src="assets/token-xray-preview.png" alt="Token X-Ray Preview" />
@@ -42,6 +44,16 @@
       <p><code>TypeScript</code> <code>C# .NET 10 WPF</code> <code>WebView2</code> <code>MCP App</code> <code>js-tiktoken</code> <code>Vitest</code></p>
       <p><a href="https://github.com/kazupop30/token-xray">ดูรายละเอียดและสถาปัตยกรรม &rarr;</a></p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kazupop30/kreng-jai-ai">Kreng Jai AI</a></h3>
+      <a href="https://github.com/kazupop30/kreng-jai-ai">
+        <img src="assets/kreng-jai-ai-preview.png" alt="Kreng Jai AI Preview" />
+      </a>
+      <p><strong>ผู้ช่วยวิเคราะห์ความเสี่ยงทางกฎหมายไทยและสแกนคอมเมนต์</strong></p>
+      <p>เว็บแอปประเมินความเสี่ยงก่อนโพสต์และสแกนคอมเมนต์ YouTube, Facebook, Instagram และ TikTok ด้วยตรรกะ AI 3 ด่านคู่กับ Apify Actors เพื่อแยกแยะคำเสี่ยงทางกฎหมายไทย</p>
+      <p><code>React 18</code> <code>Vite 5</code> <code>Tailwind CSS</code> <code>Flask</code> <code>Gemini AI</code> <code>Apify</code></p>
+      <p><a href="https://github.com/kazupop30/kreng-jai-ai">ดูรายละเอียด &rarr;</a> · <a href="https://kreng-jai-ai.vercel.app">ทดลองเล่น Live Demo &rarr;</a></p>
+    </td>
   </tr>
 </table>
 
@@ -49,9 +61,9 @@
 
 ## ทักษะหลัก (Core Technical Skills)
 
-- **Full-Stack & Web:** TypeScript, Next.js (App Router), React, Tailwind CSS, Zod, Progressive Web Apps (IndexedDB / Offline-First), PostgreSQL (`tsvector`, `pg_trgm`), Supabase, Netlify
+- **Full-Stack & Web:** TypeScript, Next.js (App Router), React 18/19, Vite, Tailwind CSS, Python Flask, Zod, Progressive Web Apps (IndexedDB / Offline-First), PostgreSQL (`tsvector`, `pg_trgm`), Supabase, Vercel, Netlify
 - **Desktop & Systems Engineering:** Python (`asyncio`, `ctypes` Win32/DWM/GDI+), C# / `.NET 10` (WPF, WebView2, Native Launchers), Windows WASAPI Audio & DSP (`scipy`, `numpy`), CustomTkinter
-- **AI & Multimodal Pipelines:** Google Gemini SDK (Vision Bounding Boxes, Tool Calling, Grounded Search), Faster-Whisper Local STT, Edge-TTS, `js-tiktoken`, Model Context Protocol (MCP Apps)
+- **AI & Multimodal Pipelines:** Google Gemini SDK (Vision Bounding Boxes, Tool Calling, Grounded Search), 3-Gate Legal Reasoning, Apify Social Scraping Orchestration, Faster-Whisper Local STT, Edge-TTS, `js-tiktoken`, Model Context Protocol (MCP Apps)
 - **Engineering Discipline:** การแยก Domain Logic จาก Host Runtime, Automated Unit Testing (Vitest), ระบบคัดกรองความเสี่ยงคำสั่ง (Risk Classifier) และ Dual-Storage Abstractions
 
 ---
