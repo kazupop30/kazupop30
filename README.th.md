@@ -33,6 +33,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/kazupop30/specsnipe">SpecSnipe</a> — ส่วนขยาย Chrome X-Ray HUD &amp; UI-to-Prompt</h4>
+      <a href="https://github.com/kazupop30/specsnipe">
+        <img src="assets/specsnipe-preview.png" alt="SpecSnipe Preview" />
+      </a>
+      <p>Chrome Extension (MV3) ส่องขนาด ฟอนต์ และสีของ UI เว็บจริงผ่าน Shadow DOM X-Ray HUD แล้วคอมไพล์เป็น AI Prompt (Tailwind + shadcn/ui) แบบประหยัด Token</p>
+      <p><code>Chrome MV3</code> <code>TypeScript</code> <code>React 18</code> <code>Tailwind CSS</code> <code>Shadow DOM</code></p>
+      <p><a href="https://github.com/kazupop30/specsnipe">ดูรายละเอียด &rarr;</a> · <a href="https://chromewebstore.google.com/detail/kamepdddpdihafagpldpaapjmopfogpb">Chrome Web Store &rarr;</a> · <a href="https://specsnipe.netlify.app">เว็บไซต์ &rarr;</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/kazupop30/nowspin">NowSpin v2</a> — วิดเจ็ตเพลงลอยบน Windows 11</h4>
+      <a href="https://github.com/kazupop30/nowspin">
+        <img src="assets/nowspin-preview.png" alt="NowSpin v2 Preview" />
+      </a>
+      <p>วิดเจ็ตเพลงน้ำหนักเบาเชื่อมตรง Windows SMTC พร้อม 4 สกิน (Vinyl, Cassette, Pill, Glass), 3 โทนกระจก, Desk Showcase (ทน Win+D) และ Ghost Mode</p>
+      <p><code>Tauri v2</code> <code>Rust</code> <code>React 19</code> <code>Windows SMTC</code> <code>Win32</code></p>
+      <p><a href="https://github.com/kazupop30/nowspin">ดูรายละเอียด &rarr;</a> · <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">Microsoft Store &rarr;</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/kazupop30/groove-vault">GrooveVault v2</a> — คลังแผ่นเสียงไวนิล (PWA)</h4>
       <a href="https://github.com/kazupop30/groove-vault">
         <img src="assets/groove-vault-preview.png" alt="GrooveVault Preview" />
@@ -78,13 +98,13 @@
 ### ทักษะและเทคโนโลยี (Tech Stack)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,react,nextjs,vite,tailwind,flask,supabase,postgres,dotnet,git,vscode,vercel,netlify&theme=dark&perline=8" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,rust,react,nextjs,vite,tailwind,tauri,flask,supabase,postgres,dotnet,git,vscode,vercel,netlify&theme=dark&perline=9" alt="Tech Stack Icons" />
 </p>
 
 | ด้านความเชี่ยวชาญ | เทคโนโลยีหลัก |
 | :--- | :--- |
-| **Full-Stack Web & Cloud** | TypeScript, Next.js 15, React 18/19, Vite, Tailwind CSS, Python Flask, PostgreSQL (`tsvector`, `pg_trgm`), Supabase, IndexedDB PWA, Vercel, Netlify |
-| **Desktop & Systems** | Python (`asyncio`, `ctypes` Win32/DWM/GDI+), C# / `.NET 10` (WPF, WebView2, Native Launchers), WASAPI Audio &amp; DSP (`scipy`, `numpy`), CustomTkinter |
+| **Full-Stack Web & Cloud** | TypeScript, Next.js 15, React 18/19, Vite, Tailwind CSS, Chrome Extension (MV3, Shadow DOM), Python Flask, PostgreSQL (`tsvector`, `pg_trgm`), Supabase, IndexedDB PWA, Vercel, Netlify |
+| **Desktop & Systems** | Rust / Tauri v2 (WinRT SMTC, MSIX), Python (`asyncio`, `ctypes` Win32/DWM/GDI+), C# / `.NET 10` (WPF, WebView2, Native Launchers), WASAPI Audio &amp; DSP (`scipy`, `numpy`), CustomTkinter |
 | **Applied AI & Engineering** | Google Gemini SDK (Vision, Tool Calling), Faster-Whisper, Edge-TTS, `js-tiktoken`, MCP Apps, Vitest, Safety &amp; Dual-Adapter Architectures |
 
 ---
