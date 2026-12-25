@@ -48,7 +48,7 @@
       </a>
       <p>Lightweight local-first desktop widget powered by Windows SMTC with 4 tactile skins (Vinyl, Cassette, Pill, Glass), 3 Glass Tones, Desk Showcase (Win+D), and Ghost Mode.</p>
       <p><code>Tauri v2</code> <code>Rust</code> <code>React 19</code> <code>Windows SMTC</code> <code>Win32</code></p>
-      <p><a href="https://github.com/kazupop30/nowspin">View Showcase &rarr;</a> · <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">Microsoft Store &rarr;</a></p>
+      <p><a href="https://github.com/kazupop30/nowspin">View Showcase &rarr;</a> · <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">Microsoft Store &rarr;</a> · <a href="https://nowspin.netlify.app">Website &rarr;</a></p>
     </td>
   </tr>
   <tr>
