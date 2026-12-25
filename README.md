@@ -112,17 +112,17 @@
 
 ---
 
-### Tech Stack &amp; Focus Areas
+### Tools &amp; Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,rust,react,nextjs,vite,tailwind,tauri,flask,supabase,postgres,dotnet,git,vscode,vercel,netlify&theme=dark&perline=9" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,react,nextjs,tailwind,firebase,supabase,git,vercel,netlify&theme=dark&perline=6" alt="Tools & Technologies Icons" />
 </p>
 
-| Area | Core Technologies |
+| Area | Core Tools &amp; Focus |
 | :--- | :--- |
-| **Full-Stack Web & Cloud** | TypeScript, Next.js 15, React 18/19, Vite, Tailwind CSS, Chrome Extension (MV3, Shadow DOM), Python Flask, PostgreSQL (`tsvector`, `pg_trgm`), Supabase, IndexedDB PWA, Vercel, Netlify |
-| **Desktop & Systems** | Rust / Tauri v2 (WinRT SMTC, MSIX), Python (`asyncio`, `ctypes` Win32/DWM/GDI+), C# / `.NET 10` (WPF, WebView2, Native Launchers), WASAPI Audio &amp; DSP (`scipy`, `numpy`), CustomTkinter |
-| **Applied AI & Engineering** | Google Gemini SDK (Vision, Tool Calling), Faster-Whisper, Edge-TTS, `js-tiktoken`, MCP Apps, Vitest, Safety &amp; Dual-Adapter Architectures |
+| **Web &amp; Coursework Foundations** | Python, JavaScript, HTML/CSS, SQL (SQLite, MySQL), React, Next.js, Tailwind CSS |
+| **AI-Assisted Engineering &amp; Product** | AI-Assisted Development Workflows (Spec-Driven Prompting, Testing &amp; Debugging), Google Gemini SDK, RAG / GraphRAG Research, System Analysis, Figma |
+| **Cloud, Tools &amp; Publishing** | Firebase / Cloud Firestore, Supabase, Git &amp; GitHub, Vercel, Netlify, Render, Chrome Web Store &amp; Microsoft Store (MSIX) Publishing |
 
 ---
 
