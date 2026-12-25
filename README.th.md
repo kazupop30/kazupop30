@@ -14,6 +14,12 @@
     <img src="https://img.shields.io/badge/Email-therdthat888%40gmail.com-0891B2?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Thammasat_University-Software_Eng_Year_2-6D28D9?style=flat-square" alt="Thammasat University" />
+  <a href="https://chromewebstore.google.com/detail/kamepdddpdihafagpldpaapjmopfogpb">
+    <img src="https://img.shields.io/badge/Chrome_Web_Store-SpecSnipe-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Web Store — SpecSnipe" />
+  </a>
+  <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">
+    <img src="https://img.shields.io/badge/Microsoft_Store-NowSpin-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Store — NowSpin" />
+  </a>
 </p>
 
 ---
@@ -92,6 +98,17 @@
     </td>
   </tr>
 </table>
+
+---
+
+### ประสบการณ์และรางวัล (Experience &amp; Recognition)
+
+| องค์กร / เวที | บทบาท / ผลงาน |
+| :--- | :--- |
+| **NECTEC** | **Legal AI Research Intern** *(ก.ค. – ส.ค. 2026)* — ทบทวนวรรณกรรม 30 ฉบับ ออกแบบสถาปัตยกรรม Thai Legal GraphRAG และ Human-in-the-Loop evidence-audit workflow |
+| **Google for Education** | **Google Student Ambassador** *(2026)* — ผ่านหลักสูตรฝึกอบรม Gemini Academy |
+| **TSE BUILDATHON (NETbay)** | **ชนะเลิศอันดับ 1** — สาย AI Travel Guide (*Bon Voyage*, Firebase Auth + Cloud Firestore) |
+| **เวทีการแข่งขันระดับประเทศ** | **Top 30 Semi-Finalist** (*JUMP THAILAND Hackathon 2026* — [Klaifun](https://klaifun.vercel.app)) · **รางวัลชมเชย** (*Thammasat Startup 2026*) และ Regional Pitching (*10th Startup Thailand League* — [Kreng Jai AI](https://kreng-jai-ai.vercel.app)) |
 
 ---
 

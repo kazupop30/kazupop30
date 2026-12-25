@@ -14,6 +14,12 @@
     <img src="https://img.shields.io/badge/Email-therdthat888%40gmail.com-0891B2?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Thammasat_University-Software_Eng_Year_2-6D28D9?style=flat-square" alt="Thammasat University" />
+  <a href="https://chromewebstore.google.com/detail/kamepdddpdihafagpldpaapjmopfogpb">
+    <img src="https://img.shields.io/badge/Chrome_Web_Store-SpecSnipe-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Web Store — SpecSnipe" />
+  </a>
+  <a href="https://apps.microsoft.com/detail/9N1MC4HW7R8V">
+    <img src="https://img.shields.io/badge/Microsoft_Store-NowSpin-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Store — NowSpin" />
+  </a>
 </p>
 
 ---
@@ -92,6 +98,17 @@
     </td>
   </tr>
 </table>
+
+---
+
+### Experience &amp; Recognition
+
+| Organization / Event | Role / Recognition |
+| :--- | :--- |
+| **NECTEC** | **Legal AI Research Intern** *(Jul – Aug 2026)* — 30-paper review, Thai Legal GraphRAG architecture &amp; Human-in-the-Loop evidence-audit workflow |
+| **Google for Education** | **Google Student Ambassador** *(2026)* — Gemini Academy Training Program Graduate |
+| **TSE BUILDATHON (NETbay)** | **1st Place** — AI Travel Guide Track (*Bon Voyage*, Firebase Auth + Cloud Firestore) |
+| **National Competitions** | **Top 30 Semi-Finalist** (*JUMP THAILAND Hackathon 2026* — [Klaifun](https://klaifun.vercel.app)) · **Honorable Mention** (*Thammasat Startup 2026*) &amp; Regional Pitching (*10th Startup Thailand League* — [Kreng Jai AI](https://kreng-jai-ai.vercel.app)) |
 
 ---
 
